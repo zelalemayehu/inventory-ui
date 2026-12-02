@@ -110,7 +110,7 @@ export function useLoad(fn, deps = []) {
 }
 
 export const money = (n) =>
-  new Intl.NumberFormat(undefined, { style: 'currency', currency: 'USD' }).format(n ?? 0);
+  new Intl.NumberFormat(undefined, { style: 'currency', currency: 'ETB' }).format(n ?? 0);
 export const roleLabel = (role) => (role === 'ADMIN' ? 'Admin' : 'Stock user');
 export const num = (n) => new Intl.NumberFormat().format(n ?? 0);
 export const when = (iso) =>
